@@ -20,7 +20,7 @@
 
 ## Инструкция по запуску
 
-1. Клонировать репозиторий https://github.com/nataries/flutter-lab2.git
+1. Клонировать репозиторий `https://github.com/nataries/flutter-lab4dz.git`
 2. Перейти в папку проекта
 3. Выполнить `flutter pub get`
 4. Запустить командой `flutter run -d chrome`
